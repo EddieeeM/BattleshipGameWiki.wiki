@@ -5,11 +5,18 @@
 ### e.g var VariableName = new Object.method();
 
 ## Layout Conventions
-### - use tab on a statement / declaration when it's inside a name space.
+### - use tab (four spaces) on a statement / declaration when it's inside a name space.
+### - Write only one statement / declaration per line.
+### - At least one blank line between method and property definitions
+### - Use parentheses to make clauses in an expression apparent
 ### e.g.
 ### if (Pass == true)
 ### {
-### //   Like this far
+### //  Like this far
 ### }
 
-### - Write only one statement / declaration per line.
+## Commenting Conventions
+### - Place the comment on a separate line
+### - Begin the comment with an uppercase letter
+### - Make one space between the (//) and the text
+### - Don't create formatted blocks of asterisks around comments
