@@ -9,7 +9,7 @@
 ### e.g.
 ### if (Pass == true)
 ### {
-###     // action
+### //   Like this far
 ### }
 
 ### - Write only one statement / declaration per line.
