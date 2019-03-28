@@ -1,5 +1,0 @@
-Wiki
-
-BattleShip
-
-Concept Design
