@@ -30,17 +30,17 @@ Specifically focuses on the location of certain objects on the grid, making sure
 
 ### Controllers (Deployment, Discovery, EndingGame, Game, Menu & HighScore)
 Each controller plays a role in dictating how the user’s interactions will affect the different objects and the timing of the events that will occur within the game. These are separated by different phases (Deployment, Discovery, EndingGame) and input/initialisation controllers (Game, HighScore, Menu).
-* Deployment
+1. Deployment
 Focuses on the beginning stages of the game; handling the creation and placement of the ships onto the SeaGrid and controlling how they will be drawn onto the screen.
-*Discovery
+2. Discovery
 Aimed towards focusing on the Battle Phase/Player’s turn to attack, it ensures that when the player selects a location to attack; the gamescreen will update the action with the other objects.
-*EndingGame
+3. EndingGame
 Handles the outcome of the game whether it will be a Win or a Loss to either players in the game; checking if all the ships on one side is destroyed before the other and closing the current game state.
-*Game
+4. Game
 Running the instance of the game is handled by this module, checking the screens being accessed by the players and determining if AI is required to be called within the game. It also handles the creation and modification of instances along with the different assets present within the game (Audio, Animation/Visuals).
-*HighScore 
+5. HighScore 
 Updates the score of each player/AI participating in the games, creating comparisons with the current score stored vs the previous instances’ score to maintain a leader board within a _Scores list and handle any user inputs for the high score. 
-*Menu
+6. Menu
 Handles the user interactions and menu layout of the game; determining the menu which will be accessed based off the button pressed by the mouse. Also maintains the grid of the game; ensuring it is drawn correctly.
 
 ### Game Logic, Resources & State
