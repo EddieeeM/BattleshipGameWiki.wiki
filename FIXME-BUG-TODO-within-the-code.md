@@ -32,9 +32,9 @@
 ***
 
 ## GAME RESOURCES 
-* Line 43: BUG --> Missing the “siren.wav” file.
-* Line 136: FIXME --> Unnecessary line for delay.
-* Line 184: FIXME --> _LoaderFull should be changed to _LoaderEmpty
+* Line 43: **BUG** --> Missing the “siren.wav” file.
+* Line 136: **FIXME** --> Unnecessary line for delay.
+* Line 184: **FIXME** --> _LoaderFull should be changed to _LoaderEmpty
 > This code file does not have much documentation involved, required a lot of testing to understand what each function does. 
 
 ***
