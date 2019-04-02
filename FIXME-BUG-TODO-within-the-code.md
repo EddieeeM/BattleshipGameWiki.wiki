@@ -41,3 +41,41 @@
 
 ## GAME STATE
 > The comments documents the enumerations well.
+
+
+## HIGHSCORECONTROLLER
+* No issues
+> The code is fully documented for all classes/functions
+
+***
+
+## MENUCONTROLLER
+* No issues
+> The code is fully documented for all classes/functions
+
+***
+
+## UTILITYFUNCTIONS
+* UpdateAnimations() does not have summary
+* DrawAnimations() does not have summary
+> The code is mostly documented for all classes/functions
+
+***
+
+## AIHARDPLAYER
+* No issues
+> The code is fully documented for all classes/functions
+
+***
+
+## AIOPTION
+* No issues
+> The code is fully documented for all classes/functions
+
+***
+
+## AIPLAYER
+* No issues
+> The code is fully documented for all classes/functions
+
+***
