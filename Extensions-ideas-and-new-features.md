@@ -1,0 +1,1 @@
+Here are some features we would like to add to BattleShip
