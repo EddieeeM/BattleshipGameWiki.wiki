@@ -79,7 +79,7 @@
 > The code is fully documented for all classes/functions
 
 ***
-##SeaGridAdapter
+## SeaGridAdapter
 * No issues
 > Every part of this code is commented. 
 Each aspect has a summary. Each parameter has a comment regarding it as well
@@ -88,7 +88,7 @@ Good overall.
 
 ***
 
-##Ship
+## Ship
 * No issues
 > Most sections are commented with summaries and sometimes more.
 Column() [Line 67] and Direction() [Line 73] lack comments. They are just read only properties though, so not much explanation is required.
@@ -96,28 +96,28 @@ Hit() is also not commented, it is an increment method. Variable names do most o
 
 ***
 
-##ShipName
+## ShipName
 * No issues
 > This is an enumeration file. The summary explains it mostly. Does not explain what each value is however it is clear the values are the spaces each boat takes on the grid.
 Good overall.
 
 ***
 
-##Tile
+## Tile
 * No issues
 > Everything has a summary and some lines have comments explaining individual lines of code. The code on line 50 through 64 could have some comments to explain it better however it is still not particularly confusing.
 Good overall.
 
 ***
 
-##TileView
+## TileView
 * No issues
 > This is an enumeration file. Each value has an explanation to it. 
 Commented very well
 
 ***
 
-##Directions
+## Directions
 * No issues
 > This is an enumeration file. Each value has an explanation to it.
 Good Overall
