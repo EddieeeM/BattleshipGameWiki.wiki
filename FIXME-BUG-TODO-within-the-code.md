@@ -123,3 +123,39 @@ Commented very well
 Good Overall
 
 ***
+
+## AttackResult
+* No issues
+> Most is just a summary explaining what each method does. Very Helpful
+
+***
+
+## SeaGrid
+* No issues
+> Most is just a summary explaining what each method does. Very Helpful
+
+***
+
+## ResultOfAttack
+* No issues
+> Explains what each value of the Enumeration represents. Very Helpful
+
+***
+
+## Player
+* No issues
+> Most is just a summary explaining what each method does. Very Helpful
+
+***
+
+## ISeaGrid
+* No issues
+> Lots of documentation explaining how the whole  method works. Very Helpful
+
+***
+
+## BattleShipGame
+* No issues
+> Most is just a summary explaining what each method does. Very Helpful
+
+***
